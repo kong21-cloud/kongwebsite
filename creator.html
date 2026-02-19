@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ผู้จัดทำ | ก้องคนหล่อ</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+
+margin:0;
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:url("bg.jpg");
+background-size:cover;
+background-position:center;
+
+font-family:sans-serif;
+color:white;
+
+}
+
+
+/* ปุ่มโฮม */
+
+.home{
+
+position:absolute;
+top:20px;
+left:20px;
+
+background:rgba(0,0,0,0.5);
+
+padding:10px 20px;
+
+border-radius:20px;
+
+color:white;
+text-decoration:none;
+
+transition:0.3s;
+
+}
+
+.home:hover{
+
+background:#00c6ff;
+transform:scale(1.1);
+
+}
+
+
+/* การ์ด */
+
+.card{
+
+background:rgba(0,0,0,0.4);
+
+padding:40px;
+
+border-radius:20px;
+
+text-align:center;
+
+backdrop-filter:blur(10px);
+
+animation:float 3s infinite ease-in-out;
+
+max-width:350px;
+
+}
+
+
+/* animation */
+
+@keyframes float{
+
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+
+}
+
+
+/* รูป */
+
+.profile{
+
+width:150px;
+height:150px;
+
+border-radius:50%;
+
+border:4px solid #00f2ff;
+
+box-shadow:0 0 20px #00f2ff;
+
+object-fit:cover;
+
+}
+
+
+/* ชื่อ */
+
+.name{
+
+font-family:Orbitron;
+
+font-size:26px;
+
+margin-top:15px;
+
+background:linear-gradient(
+90deg,
+#00f2ff,
+#00ff88,
+#ffee00,
+#ff00ff,
+#00f2ff
+);
+
+background-size:400%;
+
+-webkit-background-clip:text;
+
+color:transparent;
+
+animation:shine 4s linear infinite;
+
+}
+
+
+@keyframes shine{
+
+0%{background-position:0%;}
+100%{background-position:400%;}
+
+}
+
+
+/* ข้อมูล */
+
+.info{
+
+margin-top:15px;
+font-size:18px;
+
+}
+
+
+/* จุดประสงค์ */
+
+.purpose{
+
+margin-top:15px;
+
+font-size:16px;
+
+background:rgba(255,255,255,0.1);
+
+padding:10px;
+
+border-radius:10px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+
+<a href="index.html" class="home">
+🏠 โฮม
+</a>
+
+
+
+<div class="card">
+
+
+<img src="profile.jpg" class="profile">
+
+
+<div class="name">
+😎 Natthaporn (ก้องคนหล่อ)
+</div>
+
+
+<div class="info">
+
+💻 ผู้พัฒนาเว็บไซต์นี้
+
+<br><br>
+
+🎓 นักเรียน
+
+</div>
+
+
+<div class="purpose">
+
+🧣 จัดทำขึ้นเพื่อให้เห็นจุดเด่นของผ้าพันคอ
+
+</div>
+
+
+</div>
+
+
+</body>
+</html>

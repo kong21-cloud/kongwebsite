@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ก้องคนหล่อ</title>
+
+<style>
+
+body{
+
+margin:0;
+font-family:sans-serif;
+
+background:url(bg.jpg);
+background-size:cover;
+background-position:center;
+
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+color:white;
+
+}
+
+
+/* กล่อง */
+
+.box{
+
+background:rgba(0,0,0,0.6);
+
+padding:30px;
+
+border-radius:25px;
+
+text-align:center;
+
+width:340px;
+
+backdrop-filter:blur(10px);
+
+animation:fade 1s;
+
+}
+
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+
+/* โปรไฟล์ */
+
+.profile{
+
+width:110px;
+height:110px;
+
+border-radius:50%;
+
+border:3px solid white;
+
+margin-bottom:15px;
+
+object-fit:cover;
+
+}
+
+
+/* สีรุ้ง */
+
+.rainbow{
+
+font-size:30px;
+
+font-weight:bold;
+
+margin-bottom:20px;
+
+background:linear-gradient(
+90deg,
+red,
+orange,
+yellow,
+lime,
+cyan,
+blue,
+violet,
+red
+);
+
+background-size:400%;
+
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent;
+
+animation:rainbowMove 4s linear infinite;
+
+text-shadow:
+0 0 10px rgba(255,255,255,0.5),
+0 0 20px rgba(0,255,255,0.5);
+
+}
+
+
+@keyframes rainbowMove{
+
+0%{
+
+background-position:0%;
+
+}
+
+100%{
+
+background-position:400%;
+
+}
+
+}
+
+
+/* ปุ่ม */
+
+button{
+
+width:100%;
+
+padding:15px;
+
+margin:10px 0;
+
+border:none;
+
+border-radius:30px;
+
+font-size:18px;
+
+color:white;
+
+cursor:pointer;
+
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+
+transition:0.3s;
+
+}
+
+
+button:hover{
+
+transform:scale(1.07);
+
+box-shadow:0 0 20px cyan;
+
+}
+
+
+/* ติดต่อ */
+
+.contact{
+
+position:absolute;
+
+top:20px;
+right:20px;
+
+background:rgba(0,0,0,0.6);
+
+padding:10px 20px;
+
+border-radius:20px;
+
+cursor:pointer;
+
+transition:0.3s;
+
+}
+
+
+.contact:hover{
+
+background:cyan;
+color:black;
+
+}
+
+</style>
+
+</head>
+<body>
+
+
+
+<div class="contact" onclick="contact()">
+
+📞 ติดต่อ
+
+</div>
+
+
+
+<div class="box">
+
+
+<img src="profile.jpg" class="profile">
+
+
+<div class="rainbow">
+
+ก้องคนหล่อ 😎
+
+</div>
+
+
+
+<button onclick="review()">
+
+🧣 จุดเด่นผ้าพันคอ
+
+</button>
+
+
+<button onclick="creator()">
+
+👤 ผู้จัดทำเว็บไซต์
+
+</button>
+
+
+<button onclick="contact()">
+
+📞 ติดต่อ
+
+</button>
+
+
+</div>
+
+
+
+<script>
+
+
+function review(){
+
+window.location.href="review.html";
+
+}
+
+
+function creator(){
+
+window.location.href="creator.html";
+
+}
+
+
+function contact(){
+
+window.location.href="contact.html";
+
+}
+
+
+</script>
+
+
+
+</body>
+</html>

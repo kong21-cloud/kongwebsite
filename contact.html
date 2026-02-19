@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ติดต่อ</title>
+
+<style>
+
+body{
+
+margin:0;
+font-family:sans-serif;
+
+background:url(bg.jpg);
+background-size:cover;
+background-position:center;
+
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+color:white;
+
+}
+
+
+/* กล่อง */
+
+.box{
+
+background:rgba(0,0,0,0.6);
+
+padding:30px;
+
+border-radius:25px;
+
+text-align:center;
+
+width:320px;
+
+backdrop-filter:blur(10px);
+
+animation:fade 1s;
+
+}
+
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+
+/* หัวข้อ */
+
+.title{
+
+font-size:28px;
+
+margin-bottom:20px;
+
+background:linear-gradient(90deg,cyan,blue);
+
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent;
+
+}
+
+
+/* โลโก้เฟส */
+
+.fb{
+
+width:100px;
+
+cursor:pointer;
+
+transition:0.3s;
+
+}
+
+
+.fb:hover{
+
+transform:scale(1.2);
+
+filter:drop-shadow(0 0 15px cyan);
+
+}
+
+
+/* ปุ่มโฮม */
+
+.home{
+
+position:absolute;
+
+top:20px;
+left:20px;
+
+background:rgba(0,0,0,0.6);
+
+padding:10px 20px;
+
+border-radius:20px;
+
+cursor:pointer;
+
+transition:0.3s;
+
+}
+
+
+.home:hover{
+
+background:cyan;
+color:black;
+
+}
+
+</style>
+
+</head>
+<body>
+
+
+
+<div class="home" onclick="home()">
+
+🏠 โฮม
+
+</div>
+
+
+
+<div class="box">
+
+
+<div class="title">
+
+📞 ติดต่อ
+
+</div>
+
+
+
+<a href="https://www.facebook.com/share/1BvheuXKos/?mibextid=wwXIfr" target="_blank">
+
+<img src="fb.png" class="fb">
+
+</a>
+
+
+<p>
+
+กดโลโก้เพื่อติดต่อ Facebook
+
+</p>
+
+
+</div>
+
+
+
+<script>
+
+function home(){
+
+window.location.href="index.html";
+
+}
+
+</script>
+
+
+</body>
+</html>
